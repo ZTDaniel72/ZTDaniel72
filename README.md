@@ -9,7 +9,7 @@ When I'm not building, I run marathons, DJ, paint murals and serve as vice presi
 ## Projects
 **[Archangel](https://github.com/ZTDaniel72/archangel)** · A 3D-printed V-tail aircraft with my own flight controller. Finished, not flown yet. *C++, Python, Fusion 360*
 
-**[Defused](https://github.com/firancly/Defused)** · A bomb-defusing game you play by talking. 1st place at Horizons Arcana, a Hack Club hackathon in Singapore, in a team of four. I wrote the ESP32 firmware and did much of the breadboard work. *C++, Rust*
+**[Defused](https://github.com/firancly/Defused)** · A bomb-defusing game you play by talking. 1st place at Horizons Arcana, a Hack Club hackathon in Singapore, in a team of three. I wrote the ESP32 firmware and did much of the breadboard work. *C++, Rust*
 
 **[HumanEngine](https://github.com/ZTDaniel72/HumanEngine)** · A chess engine that plays like a person, mistakes included, and tells you its plan. *C#*
 
