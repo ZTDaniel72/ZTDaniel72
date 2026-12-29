@@ -1,4 +1,4 @@
-# Hi, I'm Dániel
+# Hi, I'm Daniel
 
 I design, build and program aircraft, and the software around them. I'm a secondary school student in Budapest, working toward a degree in aerospace engineering.
 
