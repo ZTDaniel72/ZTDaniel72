@@ -1,6 +1,8 @@
 # Hi, I'm Daniel
 
-I design, build and program aircraft, and the software around them. I'm a secondary school student in Budapest, working toward a degree in aerospace engineering.
+I build all kinds of things: aircraft, electronics, games, a chess engine and a platform for foreclosure auctions. I'm a secondary school student in Budapest, working toward a degree in aerospace engineering.
+
+When I'm not building, I run marathons, DJ, paint murals and serve as vice president of my school's student council.
 
 [![Archangel, my 3D-printed aircraft, in CAD](https://raw.githubusercontent.com/ZTDaniel72/archangel/main/docs/fuselage0724.png)](https://github.com/ZTDaniel72/archangel)
 
